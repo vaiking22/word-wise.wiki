@@ -6,8 +6,11 @@ As a student, I should be able to practice the words that I have already learned
 Sample user document in Db
 `DUMMY_USER = {
     'userName':'test',
+
     'userPassword':'Pass',
+
     'words' : ['capricious', 'irate','cajole'],
+
     'test_scores':[
         {
             'test_type':'Revision',

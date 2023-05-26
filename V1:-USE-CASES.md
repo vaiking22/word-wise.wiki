@@ -3,6 +3,33 @@
 
 As a student, I should be able to practice the words that I have already learned and review my performance using graphs. Also I should be able to see how many words from each categories did I remember correctly
 
+Sample user document in Db
+`DUMMY_USER = {
+    'userName':'test',
+    'userPassword':'Pass',
+    'words' : ['capricious', 'irate','cajole'],
+    'test_scores':[
+        {
+            'test_type':'Revision',
+            'date': date('2023-01-01'),
+            'score': {
+                'easy':3,
+                'medium':4,
+                'hard':10
+            }
+        },
+        {
+            'test_type':'Revision',
+            'date': date('2023-01-01'),
+            'score': {
+                'easy':3,
+                'medium':4,
+                'hard':10
+            }
+        }
+    ]
+}`
+
 
 # USE CASE 2:
 ## Profile Info
